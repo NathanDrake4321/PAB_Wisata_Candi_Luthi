@@ -1,4 +1,4 @@
-import 'package:Kira/Models/candi.dart';
+import 'package:kira/Models/candi.dart';
 
 var candiList = [
   Candi(

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:Kira/providers/auth_provider.dart';
+import 'package:kira/providers/auth_provider.dart';
 import 'package:provider/provider.dart';
 
 class SignInScreen extends StatefulWidget {

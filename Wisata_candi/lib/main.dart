@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:Kira/providers/auth_provider.dart';
-import 'package:Kira/providers/favorite_provider.dart';
+import 'package:kira/providers/auth_provider.dart';
+import 'package:kira/providers/favorite_provider.dart';
 import 'package:provider/provider.dart';
 
 
 // Import semua halaman yang dibutuhkan di BottomNavigationBar
-import 'package:Kira/Screens/home_screen.dart';
-import 'package:Kira/Screens/search_screen.dart';
-import 'package:Kira/Screens/profile_screen.dart';
-import 'package:Kira/Screens/Favourite_screen.dart';
+import 'package:kira/Screens/home_screen.dart';
+import 'package:kira/Screens/search_screen.dart';
+import 'package:kira/Screens/profile_screen.dart';
+import 'package:kira/Screens/favourite_screen.dart';
 
 void main() {
   runApp(

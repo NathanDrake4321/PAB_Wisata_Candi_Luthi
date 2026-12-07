@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:Kira/Screens/sign_in.dart';
-import 'package:Kira/providers/auth_provider.dart';
-import 'package:Kira/providers/favorite_provider.dart';
+import 'package:kira/Screens/sign_in.dart';
+import 'package:kira/providers/auth_provider.dart';
+import 'package:kira/providers/favorite_provider.dart';
 import 'package:provider/provider.dart';
 
 class ProfileInfoItem extends StatelessWidget {
