@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:kira/Models/candi.dart';
 import 'package:kira/Screens/detail_screen.dart';
-import 'package:kira/providers/Favorite_provider.dart';
+import 'package:kira/providers/favorite_provider.dart';
 import 'package:provider/provider.dart';
 
 class FavoriteScreen extends StatelessWidget {

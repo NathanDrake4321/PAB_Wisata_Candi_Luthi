@@ -3,12 +3,13 @@ import 'package:kira/providers/auth_provider.dart';
 import 'package:kira/providers/favorite_provider.dart';
 import 'package:provider/provider.dart';
 
-
 // Import semua halaman yang dibutuhkan di BottomNavigationBar
 import 'package:kira/Screens/home_screen.dart';
 import 'package:kira/Screens/search_screen.dart';
 import 'package:kira/Screens/profile_screen.dart';
 import 'package:kira/Screens/favourite_screen.dart';
+import 'package:kira/Widgets/animated_container.dart';
+import 'package:kira/Widgets/animated_cross_fade.dart';
 
 void main() {
   runApp(
@@ -36,6 +37,30 @@ class MyApp extends StatelessWidget {
       ),
       // Diubah dari DetailScreen menjadi MainScreen()
       home: const MainScreen(),
+    );
+  }
+}
+
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Simple Animation'),
+        backgroundColor: Colors.blue[100],
+      ),
+      body: const Padding(
+        padding: EdgeInsets.all(16.0),
+        child: Column(
+          children: [
+            AnimatedContainerWidget(),
+            Divider(),
+            AnimatedCrossFadeWidget(),
+          ],
+        ),
+      ),
     );
   }
 }
