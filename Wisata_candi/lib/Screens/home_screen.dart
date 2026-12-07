@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/Data/candi_data.dart'; // Import data candiList
-import 'package:flutter_application_1/Models/candi.dart';
+import 'package:Kira/Data/candi_data.dart'; // Import data candiList
+import 'package:Kira/Models/candi.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});

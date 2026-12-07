@@ -1,8 +1,8 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/Models/candi.dart';
-import 'package:flutter_application_1/Screens/profile_screen.dart';
-import 'package:flutter_application_1/providers/favorite_provider.dart';
+import 'package:Kira/Models/candi.dart';
+import 'package:Kira/Screens/profile_screen.dart';
+import 'package:Kira/providers/favorite_provider.dart';
 import 'package:provider/provider.dart';
 
 class DetailScreen extends StatelessWidget {

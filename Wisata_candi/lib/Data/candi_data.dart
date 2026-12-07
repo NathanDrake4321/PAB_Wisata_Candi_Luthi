@@ -1,5 +1,4 @@
-import 'package:flutter_application_1/Models/candi.dart';
-
+import 'package:Kira/Models/candi.dart';
 
 var candiList = [
   Candi(

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/Data/candi_data.dart';
-import 'package:flutter_application_1/Models/candi.dart';
+import 'package:Kira/Data/candi_data.dart';
+import 'package:Kira/Models/candi.dart';
 
 class SearchScreen extends StatefulWidget {
   const SearchScreen({super.key});
