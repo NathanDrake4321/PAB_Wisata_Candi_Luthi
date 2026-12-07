@@ -1,5 +1,6 @@
 import 'package:flutter_application_1/Models/candi.dart';
 
+
 var candiList = [
   Candi(
     name: 'Candi Borobudur',
