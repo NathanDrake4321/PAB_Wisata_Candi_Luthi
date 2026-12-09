@@ -36,33 +36,23 @@ class MyApp extends StatelessWidget {
         useMaterial3: true,
       ),
       // Diubah dari DetailScreen menjadi MainScreen()
-      home: const MainScreen(),
+      home: const HomeScreen(title: "Take Picture"),
     );
   }
 }
 
-class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key});
+class _HomeScreenState extends State<homeScreen> {
+  String _imagePath = '';
+  final picker = ImagePicker();
 
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Simple Animation'),
-        backgroundColor: Colors.blue[100],
-      ),
-      body: const Padding(
-        padding: EdgeInsets.all(16.0),
-        child: Column(
-          children: [
-            AnimatedContainerWidget(),
-            Divider(),
-            AnimatedCrossFadeWidget(),
-          ],
-        ),
-      ),
-    );
-  }
+  Future<void> _getImage(ImageSource source) ansync {}
+
+  void _showPicker(){}
+
+@override
+    Widget build(BuildContext context){
+      return const Placeholder();
+    }
 }
 
 class MainScreen extends StatefulWidget {

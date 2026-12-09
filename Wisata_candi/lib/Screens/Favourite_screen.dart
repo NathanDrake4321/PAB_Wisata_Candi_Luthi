@@ -10,7 +10,7 @@ class FavoriteScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final favoriteNames = context.watch<FavoriteProvider>().favouriteNames;
-    final favoriteCandis = candiList
+    final favoriteCandis = candilist
         .where((candi) => favoriteNames.contains(candi.name))
         .toList();
 
